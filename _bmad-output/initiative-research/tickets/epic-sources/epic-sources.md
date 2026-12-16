@@ -31,6 +31,7 @@ OKR-1 in the parent initiative.
 |---|---|---|
 | 1.1 | Disambiguate the seed corpus | E01-REQ-01 |
 | 1.2 | Recover dissertation record | E01-REQ-02 |
+| 1.3 | Trace institutional and catalog evidence | E01-REQ-02 |
 
 ## Done when
 

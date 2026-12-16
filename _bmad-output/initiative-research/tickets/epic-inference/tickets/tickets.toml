@@ -27,3 +27,17 @@ after = []
 risk = "medium"
 hitl = false
 refine = false
+
+[[entry]]
+id = 3
+type = "spike"
+title = "Assess independent cohorts and endpoints"
+description = "Review all citing works and search beyond the citation graph. Compare the closest primary reports to C1 and S1."
+verify = "Test exact snapshot coverage, classify evidence and preserve incomplete assessments with source locators."
+covers = ["E04-REQ-02"]
+after = [2]
+risk = "medium"
+refine = false
+okrs = ["OKR-4"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]

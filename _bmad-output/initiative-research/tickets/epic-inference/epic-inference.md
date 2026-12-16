@@ -31,6 +31,7 @@ OKR-4 in the parent initiative.
 |---|---|---|
 | 4.1 | Register six hypotheses | E04-REQ-01 |
 | 4.2 | Review independent replications | E04-REQ-02 |
+| 4.3 | Assess independent cohorts and endpoints | E04-REQ-02 |
 
 ## Done when
 
