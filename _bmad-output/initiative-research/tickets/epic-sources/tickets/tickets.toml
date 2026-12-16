@@ -27,3 +27,17 @@ after = []
 risk = "medium"
 hitl = false
 refine = false
+
+[[entry]]
+id = 3
+type = "spike"
+title = "Trace institutional and catalog evidence"
+description = "Seek the UH dissertation via alternate public indexes and verify author, degree, supervision and study overlap where supported."
+verify = "Document the source trail, precise attribution limits and stable identifiers or negative searches."
+covers = ["E01-REQ-02"]
+after = [2]
+risk = "medium"
+refine = false
+okrs = ["OKR-1"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]

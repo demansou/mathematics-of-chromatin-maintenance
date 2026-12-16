@@ -1,0 +1,153 @@
+{
+  "retrieved": "2026-12-16",
+  "source": "Europe PMC",
+  "query": "TITLE_ABS:HIRA AND (TITLE_ABS:muscle OR TITLE_ABS:cardiomyocyte* OR TITLE_ABS:cardiac OR TITLE_ABS:heart OR TITLE_ABS:myofiber* OR TITLE_ABS:myogenic OR TITLE_ABS:myoblast* OR TITLE_ABS:myocyte* OR TITLE_ABS:sarcolemm* OR TITLE_ABS:MnSOD) AND (TITLE_ABS:histone OR TITLE_ABS:chromatin OR TITLE_ABS:H3.3 OR TITLE_ABS:chaperone OR TITLE_ABS:22q11* OR TITLE_ABS:DiGeorge)",
+  "count": 29,
+  "records": {
+    "MED:40822342": {
+      "title": "DAXX-dependent H3.3 deposition maintains myoblast cell identity independently of other histone chaperone complexes.",
+      "year": 2025,
+      "doi": "10.1016/j.isci.2025.113119"
+    },
+    "MED:34103504": {
+      "title": "HIRA stabilizes skeletal muscle lineage identity.",
+      "year": 2021,
+      "doi": "10.1038/s41467-021-23775-9"
+    },
+    "MED:39842802": {
+      "title": "Development of a TaqMan-based dosage analysis PCR assay for the molecular diagnosis of 22q11.2 deletion syndrome.",
+      "year": 2025,
+      "doi": "10.1266/ggs.24-00142"
+    },
+    "MED:41940406": {
+      "title": "HIRA, NKX2-5, and GATA4 Alterations versus Cardiac Malformations Related to 22q11.2 Deletion Syndrome.",
+      "year": 2026,
+      "doi": "10.1159/000546625"
+    },
+    "MED:27515126": {
+      "title": "Differential regulation of the histone chaperone HIRA during muscle cell differentiation by a phosphorylation switch.",
+      "year": 2016,
+      "doi": "10.1038/emm.2016.68"
+    },
+    "MED:30030774": {
+      "title": "HIRA directly targets the enhancers of selected cardiac transcription factors during in vitro differentiation of mouse embryonic stem cells.",
+      "year": 2018,
+      "doi": "10.1007/s11033-018-4247-z"
+    },
+    "MED:27518902": {
+      "title": "HIRA Is Required for Heart Development and Directly Regulates Tnni2 and Tnnt3.",
+      "year": 2016,
+      "doi": "10.1371/journal.pone.0161096"
+    },
+    "MED:26935106": {
+      "title": "Cardiomyocyte-specific conditional knockout of the histone chaperone HIRA in mice results in hypertrophy, sarcolemmal damage and focal replacement fibrosis.",
+      "year": 2016,
+      "doi": "10.1242/dmm.022889"
+    },
+    "MED:28600325": {
+      "title": "HIRA deficiency in muscle fibers causes hypertrophy and susceptibility to oxidative stress.",
+      "year": 2017,
+      "doi": "10.1242/jcs.200642"
+    },
+    "MED:21173268": {
+      "title": "Myogenic transcriptional activation of MyoD mediated by replication-independent histone deposition.",
+      "year": 2011,
+      "doi": "10.1073/pnas.1009830108"
+    },
+    "PPR:PPR1129883": {
+      "title": "Novel 22q11.2 Deletions Detection Assay Using Gel Electrophoresis",
+      "year": 2025,
+      "doi": "10.20944/preprints202512.0052.v1"
+    },
+    "ETH:790506": {
+      "title": "The role of HIRA in cardiovascular development",
+      "year": 2016,
+      "doi": ""
+    },
+    "MED:22705305": {
+      "title": "The role of histone chaperones in osteoblastic differentiation of C2C12 myoblasts.",
+      "year": 2012,
+      "doi": "10.1016/j.bbrc.2012.06.026"
+    },
+    "MED:21414300": {
+      "title": "Histone chaperones cooperate to mediate Mef2-targeted transcriptional regulation during skeletal myogenesis.",
+      "year": 2011,
+      "doi": "10.1016/j.bbrc.2011.03.055"
+    },
+    "MED:30410196": {
+      "title": "22q11.2 deletion detected by in situ hybridization in Mexican patients with velocardiofacial syndrome-like features.",
+      "year": 2018,
+      "doi": "10.25100/cm.v49i2.3402"
+    },
+    "MED:26596463": {
+      "title": "Live detection and purification of cells based on the expression of a histone chaperone, HIRA, using a binding peptide.",
+      "year": 2015,
+      "doi": "10.1038/srep17218"
+    },
+    "MED:23912483": {
+      "title": "HIRA is essential for the development of gibel carp.",
+      "year": 2014,
+      "doi": "10.1007/s10695-013-9839-x"
+    },
+    "MED:31647121": {
+      "title": "DiGeorge syndrome chromosome region deletion and duplication: Prenatal genotype-phenotype variability in fetal ultrasound and MRI.",
+      "year": 2019,
+      "doi": "10.1002/pd.5572"
+    },
+    "MED:27748330": {
+      "title": "HIRA Gene is Lower Expressed in the Myocardium of Patients with Tetralogy of Fallot.",
+      "year": 2016,
+      "doi": "10.4103/0366-6999.191745"
+    },
+    "MED:34196458": {
+      "title": "Central 22q11.2 deletion (LCR22 B-D) in a fetus with severe fetal growth restriction and a mother with severe systemic lupus erythematosus: Further evidence of CRKL haploinsufficiency in the pathogenesis of 22q11.2 deletion syndrome.",
+      "year": 2021,
+      "doi": "10.1002/ajmg.a.62346"
+    },
+    "MED:9063745": {
+      "title": "The murine homologue of HIRA, a DiGeorge syndrome candidate gene, is expressed in embryonic structures affected in human CATCH22 patients.",
+      "year": 1997,
+      "doi": "10.1093/hmg/6.2.247"
+    },
+    "MED:28604963": {
+      "title": "[Phenotypic and genotypic analysis of a fetus carrying an intermediate 22q11.2 deletion encompassing the CRKL gene].",
+      "year": 2017,
+      "doi": "10.3760/cma.j.issn.1003-9406.2017.03.018"
+    },
+    "MED:15333760": {
+      "title": "A chicken model for DGCR6 as a modifier gene in the DiGeorge critical region.",
+      "year": 2004,
+      "doi": "10.1203/01.pdr.0000136151.50127.1c"
+    },
+    "MED:9063744": {
+      "title": "Cloning and developmental expression analysis of chick Hira (Chira), a candidate gene for DiGeorge syndrome.",
+      "year": 1997,
+      "doi": "10.1093/hmg/6.2.237"
+    },
+    "MED:9933243": {
+      "title": "HIRA, a DiGeorge syndrome candidate gene, is required for cardiac outflow tract septation.",
+      "year": 1999,
+      "doi": "10.1161/01.res.84.2.127"
+    },
+    "MED:21134246": {
+      "title": "Frequency of 22q11.2 microdeletion in children with congenital heart defects in western poland.",
+      "year": 2010,
+      "doi": "10.1186/1471-2431-10-88"
+    },
+    "MED:19268070": {
+      "title": "Identification of candidate genes for congenital ventricular septal defects with HSA22q11 loss of heterozygosity.",
+      "year": 2009,
+      "doi": "10.1016/s1885-5857(09)71555-5"
+    },
+    "MED:9790763": {
+      "title": "Isolation and characterization of a human gene containing a nuclear localization signal from the critical region for velo-cardio-facial syndrome on 22q11.",
+      "year": 1998,
+      "doi": "10.1006/geno.1998.5488"
+    },
+    "MED:9326327": {
+      "title": "Molecular definition of 22q11 deletions in 151 velo-cardio-facial syndrome patients.",
+      "year": 1997,
+      "doi": "10.1086/515508"
+    }
+  }
+}
