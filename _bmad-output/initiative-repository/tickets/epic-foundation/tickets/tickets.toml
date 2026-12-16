@@ -1,0 +1,14 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Establish public research governance"
+description = "Initialize demansou/mathematics-of-chromatin-maintenance, vendor the pinned BMAD utilities, document the charter and index scoped work."
+verify = "Run BMAD status and trace on both initiatives, compare upstream scripts and verify public repository ownership."
+covers = ["E01-REQ-01"]
+okrs = ["OKR-1"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false
