@@ -1,0 +1,15 @@
+[[epic]]
+id = 1
+slug = "epic-foundation"
+title = "Accountable publication"
+description = "Initialize demansou/mathematics-of-chromatin-maintenance, vendor the pinned BMAD utilities, document the charter and index scoped work."
+covers = ["CAP-1"]
+okrs = ["OKR-1"]
+
+[[epic]]
+id = 2
+slug = "epic-verification"
+title = "Reproducible delivery"
+description = "Check ticket scopes, evidence, model outputs and proof dependencies locally and on GitHub."
+covers = ["CAP-2"]
+okrs = ["OKR-2"]

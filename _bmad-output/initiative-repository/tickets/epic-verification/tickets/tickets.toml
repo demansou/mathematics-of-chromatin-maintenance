@@ -1,0 +1,14 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Audit every change"
+description = "Check ticket scopes, evidence, model outputs and proof dependencies locally and on GitHub."
+verify = "Run make verify and compare the review scopes against the PR base."
+covers = ["E02-REQ-01"]
+okrs = ["OKR-2"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false

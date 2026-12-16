@@ -1,0 +1,29 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Register six hypotheses"
+description = "Distinguish alternatives and preregister decision criteria for further review."
+verify = "Validate required fields and model links for H1 through H6."
+covers = ["E04-REQ-01"]
+okrs = ["OKR-4"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false
+
+[[entry]]
+id = 2
+type = "spike"
+title = "Review independent replications"
+description = "Match tissue, time, genotype, endpoints and cohort independence for candidate replications."
+verify = "Record inclusion reasons and explicit negative searches with dates."
+covers = ["E04-REQ-02"]
+okrs = ["OKR-4"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false

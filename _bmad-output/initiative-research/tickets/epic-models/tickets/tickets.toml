@@ -1,0 +1,29 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Bound residual signal"
+description = "Prove dilution bounds, characterize a counterexample and model a maintenance step."
+verify = "Compile with pinned Mathlib and audit every theorem using Lean."
+covers = ["E03-REQ-01"]
+okrs = ["OKR-3"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false
+
+[[entry]]
+id = 2
+type = "spike"
+title = "Test measurement assumptions"
+description = "Explore sensitivity of inferred signal to heterogeneous tissue weights."
+verify = "Recompute exact thresholds and check illustrative trajectories independently."
+covers = ["E03-REQ-02"]
+okrs = ["OKR-3"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false

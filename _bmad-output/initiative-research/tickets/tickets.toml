@@ -1,0 +1,31 @@
+[[epic]]
+id = 1
+slug = "epic-sources"
+title = "Evidence with provenance"
+description = "Attribute claims to primary sources with tissue, age, uncertainties and contrary findings."
+covers = ["CAP-1"]
+okrs = ["OKR-1"]
+
+[[epic]]
+id = 2
+slug = "epic-atlas"
+title = "Independent discovery routes"
+description = "Expose directional references and mechanism analogies with transparent ranks and failure conditions."
+covers = ["CAP-2"]
+okrs = ["OKR-2"]
+
+[[epic]]
+id = 3
+slug = "epic-models"
+title = "Conditional mathematics"
+description = "Prove dilution bounds, characterize a counterexample and model a maintenance step."
+covers = ["CAP-3"]
+okrs = ["OKR-3"]
+
+[[epic]]
+id = 4
+slug = "epic-inference"
+title = "Falsifiable predictions"
+description = "Distinguish alternatives and preregister decision criteria for further review."
+covers = ["CAP-4"]
+okrs = ["OKR-4"]

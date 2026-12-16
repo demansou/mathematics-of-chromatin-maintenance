@@ -1,0 +1,14 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Build an offline atlas"
+description = "Expose directional references and mechanism analogies with transparent ranks and failure conditions."
+verify = "Rebuild the graph offline and test filters, rankings and citation directions."
+covers = ["E02-REQ-01"]
+okrs = ["OKR-2"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
+after = []
+risk = "medium"
+hitl = false
+refine = false
