@@ -14,6 +14,8 @@ If scar contributes at most 10% of the effective measurement weight, a linear mi
 |---|---|
 | [Research atlas](atlas/index.html) · [Methods](atlas/README.md) | Download the HTML file and open locally. Search 111 works, 441 directed citations and nine curated connections. |
 | [Published evidence](evidence/README.md) | Trace seven claims to their sources, including the negative ROS comparison. |
+| [UH research record](evidence/dissertation.md) | See which findings overlap the December 2016 university work. |
+| [Independent replication review](evidence/replication.md) | Compare 60 records, including a muscle stem cell study beyond the original citation screen. |
 | [Six hypotheses](hypotheses/README.md) | Examine alternatives, falsifiers and missing evidence. |
 | [Model source](lean/Chromatin.lean) · [Simulations](tools/model.py) | Compare exact bounds with synthetic histories of equal total burden. |
 | [Research charter](_bmad-output/charter.md) · [Decisions](_bmad-output/decisions.md) | Follow the BMAD program and its limitations. |

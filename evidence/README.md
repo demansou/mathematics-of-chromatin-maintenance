@@ -4,7 +4,7 @@ Use [claims.json](claims.json) for seven claim-level records with locators, cont
 
 ## Authorship
 
-The anchor is Nicolas Valenzuela, Department of Biology and Biochemistry, University of Houston. His two first-author papers share Benjamin Soibam, Yu Liu, Robert J. Schwartz and M. David Stewart. Matching first names alone are inadequate for merging author records. This selection deliberately excludes automatic attribution of architecture, Ottawa imaging or Chilean modeling publications. The [dissertation](dissertation.md) remains unresolved.
+The anchor is Nicolas Valenzuela, Department of Biology and Biochemistry, University of Houston. His two first-author papers share Benjamin Soibam, Yu Liu, Robert J. Schwartz and M. David Stewart. Matching first names alone are inadequate for merging author records. This selection deliberately excludes automatic attribution of architecture, Ottawa imaging or Chilean modeling publications. The [December 2016 UH record](dissertation.md) explicitly links to the cardiac article. Degree and supervisor fields remain unverified.
 
 | ID | Source | Basis |
 |---|---|---|
