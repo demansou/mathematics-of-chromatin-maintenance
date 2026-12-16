@@ -22,8 +22,8 @@ OKR-1 in the parent initiative.
 
 ## Requirements
 
-- **E01-REQ-01 (OKR-1)** — Attribute claims to primary sources with tissue, age, uncertainties and contrary findings.
-- **E01-REQ-02 (OKR-1)** — Find a stable institutional URL and verify degree, supervisor and chapter overlap.
+- **E01-REQ-01 (OKR-1)** — The project shall attribute claims to primary sources with tissue, age, uncertainties and contrary findings.
+- **E01-REQ-02 (OKR-1)** — The project shall find a stable institutional URL and verify degree, supervisor and chapter overlap.
 
 ## Story Coverage Matrix
 

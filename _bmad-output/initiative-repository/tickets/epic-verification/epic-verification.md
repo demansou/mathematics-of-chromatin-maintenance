@@ -22,7 +22,7 @@ OKR-2 in the parent initiative.
 
 ## Requirements
 
-- **E02-REQ-01 (OKR-2)** — Check ticket scopes, evidence, model outputs and proof dependencies locally and on GitHub.
+- **E02-REQ-01 (OKR-2)** — The project shall check ticket scopes, evidence, model outputs and proof dependencies locally and on GitHub.
 
 ## Story Coverage Matrix
 

@@ -1,0 +1,69 @@
+[
+ {
+  "id":"H1","title":"Accumulation before visible pathology","priority":2,"confidence":"Low",
+  "motivation":"Skeletal muscle shows early transcriptional changes and late pathology.",
+  "sources":["S1"],"model":"x(t+1)=a x(t)+b with x(0)=0 and 0<a<1. A fixed detection threshold lies between early and late deficits.",
+  "assumptions":"Positive constant burden, common intervals and stable mapping from latent deficit to readout.",
+  "alternative":"An age-specific insult changes burden abruptly.",
+  "prediction":"In comparable intermediate cohorts, deficits increase with diminishing increments.",
+  "falsifier":"Reject the constant-input model if intermediate increments reliably accelerate or reverse beyond prespecified error.",
+  "available":"Two ages with different pathology reports.","missing":"Comparable intermediate quantitative endpoints and a calibrated threshold.",
+  "theorems":["equilibrium_iff","monotone_step","contraction"]
+ },
+ {
+  "id":"H2","title":"Dilution alone is insufficient","priority":1,"confidence":"Conditional",
+  "motivation":"The reported MnSOD loss is large relative to the scar volume.",
+  "sources":["C1"],"model":"M=(1-w)r+ws. At w≤0.1, M≤0.2 implies r≤2/9 for nonnegative signals.",
+  "assumptions":"Linear response, matched normalization, scar fraction bounds the effective share.",
+  "alternative":"Differential protein recovery or loading makes scar volume a misleading proxy.",
+  "prediction":"Intact-region MnSOD is lower than control if the weight and readout bounds hold.",
+  "falsifier":"Reject the biological inference if independently measured effective weights explain the drop with intact r near one. If r>2/9 with both bounds verified, reject the readout model.",
+  "available":"Authors’ estimates from the affected ventricular region.","missing":"Raw linear-range intensities, loading uncertainty, individual samples and regional effective weights.",
+  "theorems":["residual_bound","bound_sharp","dilution_iff","weight_threshold","nonidentifiable"]
+ },
+ {
+  "id":"H3","title":"Local injury can escape a bulk threshold","priority":3,"confidence":"Low",
+  "motivation":"Focal staining coexists with a negative ventricular comparison.",
+  "sources":["C2","C3"],"model":"For local burdens x and y compare max(x,y) to a threshold while observing (x+y)/2.",
+  "assumptions":"Comparable compartments, equal weights, local readout tracks injury.",
+  "alternative":"Assay-specific staining or scar-related secondary damage.",
+  "prediction":"Within similar bulk readings, higher regional maxima associate with focal lesions.",
+  "falsifier":"Reject if validated regional maxima stay below the prespecified injury threshold in lesion-positive samples.",
+  "available":"Two of six hearts showed positive patches. The ROS assay used a different endpoint.",
+  "missing":"Matched spatial and aggregate observations with measurement limits and independent cohorts.",
+  "theorems":["local_counterexample"]
+ },
+ {
+  "id":"H4","title":"Equal resting signals can hide different resilience","priority":4,"confidence":"Low",
+  "motivation":"A negative bulk ROS result leaves response dynamics unresolved.",
+  "sources":["C1","C2"],"model":"Holding equilibrium q fixed via b=(1-a)q, the residual after a displacement d is ad.",
+  "assumptions":"Equal initial displacement and comparable linear relaxation about q.",
+  "alternative":"Only baseline production changes, with unchanged relaxation.",
+  "prediction":"At matched baseline and displacement, residual deviation is greater in deficient tissue.",
+  "falsifier":"Reject slower relaxation if matched decay estimates are equal within a predefined equivalence margin or consistently faster.",
+  "available":"Resting group comparisons, without established equivalence.","missing":"Calibrated time series and independent estimates of baseline variability.",
+  "theorems":["steady_ambiguity","equilibrium_iff","reverse_iff"]
+ },
+ {
+  "id":"H5","title":"Developmental context changes the effect of timing","priority":5,"confidence":"Low",
+  "motivation":"Cardiac deletion contexts differ and pigment lineages show a timing effect.",
+  "sources":["D1","C3","P1"],"model":"The constant-retention null predicts late minus early burden (1-a)(c-b) for c>b. A stronger early effect would require additional structure.",
+  "assumptions":"Same lineage, matched effective burdens, common follow-up endpoint and fixed retention under the null.",
+  "alternative":"Lineage composition or deletion efficiency accounts for all differences.",
+  "prediction":"Early exposure produces greater persistent dysfunction than the matched later exposure, reversing the null ordering.",
+  "falsifier":"Reject this reversal if matched comparisons exclude greater early dysfunction at the preregistered resolution.",
+  "available":"Different mouse contexts. No matched muscle comparison.","missing":"Within-lineage timing contrasts, efficiency estimates and age controls.",
+  "theorems":["history_gap"]
+ },
+ {
+  "id":"H6","title":"A common relaxation law across muscle types","priority":6,"confidence":"Very low",
+  "motivation":"Heart and skeletal muscle share maintenance demands and hypertrophy findings.",
+  "sources":["S1","C3"],"model":"After independent time calibration, successive deviations from equilibrium have the same ratio a across tissues.",
+  "assumptions":"Comparable normalized observables, nonzero deviations and independently fixed time scales.",
+  "alternative":"Tissue-specific retention rates or changing cell composition.",
+  "prediction":"A cardiac ratio predicts a held-out skeletal trajectory within prespecified uncertainty.",
+  "falsifier":"Reject if independent uncertainty intervals for calibrated ratios are disjoint or held-out residuals systematically exceed bounds.",
+  "available":"Qualitative resemblance with overlapping investigators.","missing":"Matched trajectories, external calibration and a held-out study.",
+  "theorems":["contraction","equilibrium_iff"]
+ }
+]

@@ -34,15 +34,25 @@ files:
 - tools/bmad/spec_lint.py
 - tools/bmad/tickets.py
 - tools/work.py
-status: in-progress
+status: in-review
 ticket: 1
 title: Establish public research governance
+okrs:
+- OKR-1
+invariants:
+- INV-1
+context:
+- _bmad-output/initiative-repository/initiative-repository.md
 ---
 
 ## Plan
 
-Set up governance and public repository under demansou.
+Set up local governance for the public repository. Track GitHub provisioning separately under 1.2.
 
 ## Acceptance
 
-Check official ticket scripts, trace both initiatives and verify public ownership.
+Check official ticket scripts, trace both initiatives and verify the local remote configuration.
+
+## Evidence
+
+make board and the BMAD specification linter passed for two initiatives and six epics. Compared tickets.py, frontmatter.py and spec_lint.py with cmp against the official raw files at 466d3822ba28eeff215d08a52500b2aa4df06cf3. All matched. git remote get-url origin returned the approved demansou HTTPS destination. GitHub denied createRepository. Publication tracked under repository 1.2.

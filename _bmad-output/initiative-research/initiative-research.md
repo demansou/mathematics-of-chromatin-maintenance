@@ -21,4 +21,4 @@ risk: medium
 
 ## Invariants
 
-- **INV-1** — Preserve measured, modeled and conjectural claims separately. Every change requires scoped evidence.
+- **INV-1** — The project shall preserve measured, modeled and conjectural claims separately. Every change requires scoped evidence.
