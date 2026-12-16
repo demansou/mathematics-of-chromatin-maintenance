@@ -22,8 +22,8 @@ OKR-3 in the parent initiative.
 
 ## Requirements
 
-- **E03-REQ-01 (OKR-3)** — Prove dilution bounds, characterize a counterexample and model a maintenance step.
-- **E03-REQ-02 (OKR-3)** — Explore sensitivity of inferred signal to heterogeneous tissue weights.
+- **E03-REQ-01 (OKR-3)** — The project shall prove dilution bounds, characterize a counterexample and model a maintenance step.
+- **E03-REQ-02 (OKR-3)** — The project shall explore sensitivity of inferred signal to heterogeneous tissue weights.
 
 ## Story Coverage Matrix
 

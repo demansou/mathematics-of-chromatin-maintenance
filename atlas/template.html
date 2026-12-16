@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chromatin maintenance · Research atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#17332e;font:16px/1.5 system-ui}
+main{max-width:1330px;margin:auto;padding:4vw}h1,h2{font:normal clamp(30px,4vw,55px)/1.1 Georgia;margin:.4em 0}
+h2{font-size:28px}a{color:#096857}small,label,b{font-size:13px}header{border-top:4px solid;padding-top:18px}
+small{letter-spacing:.07em;text-transform:uppercase;color:#47645f}
+nav,section{display:grid;gap:16px;grid-template-columns:1fr 1fr 1fr;margin-top:22px}section{grid-template-columns:40% 1fr}
+input,select,button{width:100%;background:white;border:1px solid #cad5cf;color:inherit;padding:12px;font:inherit;text-align:left;border-radius:5px}
+input,select{margin-top:5px;font-size:16px}button{cursor:pointer;margin:3px 0}button:hover,button:focus{border-color:#096857;background:#e3f1e6}
+button[aria-current=true]{background:#12473d;color:white}button span{display:block;font-size:13px;opacity:.8;margin-top:6px}
+article{background:white;padding:24px;border-radius:8px;overflow-wrap:anywhere}aside{max-height:84vh;overflow:auto;padding-right:7px}
+.note{padding:14px 16px;border-left:3px solid #cf8142;background:#faf6ee;margin:14px 0}.note p{margin:.4em 0}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:14px}.links button{font-size:14px}
+@media(max-width:750px){section,nav,.links{grid-template-columns:1fr}aside{max-height:34vh}article{padding:15px}}
+</style>
+<main><header><small>Mathematics of chromatin maintenance &nbsp; / &nbsp; Atlas 01</small>
+<h1>How does muscle maintain itself?</h1><div id="summary"></div></header>
+<nav><label>Rank relative to<select id="seed"><option value="W2292591922">2016 · Cardiac muscle</option><option value="W2623322007">2017 · Skeletal muscle</option></select></label>
+<label>Explore<select id="mode"><option value="all">All records</option><option value="out">References of seed</option><option value="incoming">Citing the seed</option><option value="transfer">Mechanisms and analogies</option><option value="review">Classified evidence</option></select></label>
+<label>Find a paper<input id="query" type="search" placeholder="Title, DOI, year, claim or mechanism"></label></nav>
+<p id="count" aria-live="polite"></p>
+<section><aside id="list"></aside><article id="detail"></article></section>
+<p>Ranking uses shared OpenAlex references divided by the geometric mean of both reference counts. Missing lists are unranked. Reference overlap measures bibliographic proximity only. Arrows run from the citing paper to the cited paper. Curated connections are independent of citation direction.</p>
+</main>
+<script>
+const db=__DATA__;
+const $=id=>document.getElementById(id), works=db.works, entries=Object.values(works);
+const claims=id=>db.claims.filter(c=>c.work===id), ties=id=>db.transfers.filter(t=>t.slice(0,2).includes(id));
+const node=(tag,txt,parent)=>{let el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
+let active=$('seed').value;
+$('summary').textContent=entries.length+' papers · '+entries.reduce((n,w)=>n+w.out.length,0)+' citations · '+db.transfers.length+' curated connections · OpenAlex '+db.retrieved;
+function button(parent,w,label,selected=false){
+ const b=node('button',w.title,parent);node('span',label,b);
+ if(selected)b.setAttribute('aria-current','true');
+ b.onclick=()=>{active=w.id;show();if(innerWidth<751)$('detail').scrollIntoView()};
+}
+function neighborhood(box,w){
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ svg.setAttribute('viewBox','0 0 560 265');svg.setAttribute('aria-label','Local citation and mechanism map');
+ svg.style.width='100%';box.append(svg);
+ const draw=(tag,attrs,parent=svg)=>{
+  let el=document.createElementNS(svg.namespaceURI,tag);
+  for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+  parent.append(el);return el;
+ };
+ function label(x,y,text,size=13){
+  draw('text',{x,y,'font-size':size,'text-anchor':'middle',fill:'#17332e'}).textContent=text;
+ }
+ const peers=ties(w.id).map(t=>t[0]===w.id?t[1]:t[0]);
+ const dots=[];
+ for(const [ids,x,title] of [[w.incoming,65,'Citing'],[w.out,495,'References'],[peers,280,'Connections']]){
+  label(x,20,title+' · '+ids.length,15);
+  const transfer=x===280;
+  ids.forEach((id,i)=>{
+   const dx=transfer?280+(i-(ids.length-1)/2)*34:x+((i%5)-2)*20;
+   const dy=transfer?51:142+(Math.floor(i/5)-(Math.ceil(ids.length/5)-1)/2)*22;
+   const fill=transfer?'#ba5a2b':'#167663';
+   draw('line',{x1:280,y1:142,x2:dx,y2:dy,stroke:fill,opacity:transfer?.6:.2,'stroke-dasharray':transfer?'4 3':'none'});
+   dots.push([id,dx,dy,fill]);
+  });
+ }
+ draw('circle',{cx:280,cy:142,r:30,fill:'#153f39'});
+ draw('text',{x:280,y:147,'text-anchor':'middle',fill:'white','font-size':15}).textContent=w.year;
+ label(280,194,'Citations flow →');
+ for(const [id,cx,cy,fill] of dots){
+  const dot=draw('circle',{cx,cy,r:7,fill,stroke:'white',tabindex:0,role:'button','aria-label':works[id].title});
+  dot.style.cursor='pointer';draw('title',{},dot).textContent=works[id].title;
+  dot.onclick=()=>{active=id;show()};
+  dot.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();dot.onclick()}};
+ }
+}
+function show(reset=false){
+ const seed=$('seed').value, mode=$('mode').value, term=$('query').value.trim().toLowerCase();
+ const score=w=>w.rank[seed][1]??-1;
+ const rows=entries.filter(w=>{
+ const match=mode==='all'||(mode==='transfer'?ties(w.id).length:mode==='review'?claims(w.id).length:works[seed][mode].includes(w.id));
+ return match&&JSON.stringify([w.title,w.doi,w.year,w.id,claims(w.id),ties(w.id)]).toLowerCase().includes(term);
+ }).sort((a,b)=>score(b)-score(a)||a.id.localeCompare(b.id));
+ const list=$('list'), box=$('detail');list.replaceChildren();box.replaceChildren();
+ if(reset){active=rows[0]?.id;list.scrollTop=0}
+ $('count').textContent=rows.length+' results · ranked by reference cosine';
+ for(const w of rows){
+ const [n,s]=w.rank[seed];
+ button(list,w,w.year+' · '+(w.id===seed?'Seed':s===null?'Unranked':n+' shared · '+s.toFixed(3)),w.id===active);
+ }
+ if(!active){node('h2','No matching papers',box);return}
+ const w=works[active];
+ node('small',w.year+' · '+w.id+(rows.includes(w)?'':' · Linked paper outside filter'),box);
+ node('h2',w.title,box);
+ const link=node('a',w.doi||'OpenAlex record',box);link.href=w.doi||'https://openalex.org/'+w.id;
+ link.target='_blank';link.rel='noopener';
+ const [n,s]=w.rank[seed];
+ node('p',n+' shared references · '+w.size+' indexed here · '+works[seed].size+' for the seed · cosine '+(s===null?'undefined':s.toFixed(4)),box);
+ neighborhood(box,w);
+ if(!claims(active).length)node('p','Bibliographic record only. Scientific claims have not been assessed.',box);
+ for(const c of claims(active)){
+ let d=node('div','',box);d.className='note';node('b',c.id+' · '+c.type+' · '+c.locator,d);node('p',c.finding,d);node('p',c.limit,d);
+ }
+ for(const [a,b,k,m,limit] of ties(active)){
+ node('b',k+' · '+m,box);button(box,works[a===active?b:a],limit);
+ }
+ const links=node('div','',box);links.className='links';
+ for(const [side,title] of [['out','Cites →'],['incoming','← Cited by']]){
+ let col=node('div','',links);node('h3',title+' ('+w[side].length+')',col);
+ for(const id of w[side])button(col,works[id],String(works[id].year));
+ }
+}
+for(const id of ['seed','mode','query'])$(id).oninput=()=>show(true);
+show(true)
+</script></html>

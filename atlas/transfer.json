@@ -1,0 +1,11 @@
+[
+ ["W2292591922","W2623322007","shared mechanism","HIRA loss in differentiated muscle","Heart and skeletal muscle have distinct loads and assays. Shared authorship limits independence."],
+ ["W2292591922","W2507601502","contextual tension","HIRA and cardiac development","Cardiogenic mesoderm and differentiated cardiomyocytes differ in timing and lineage."],
+ ["W2623322007","W4410416479","transfer candidate","Developmental timing and delayed phenotypes","Pigment stem cells divide. A critical window in muscle remains speculative."],
+ ["W2292591922","W2905472553","mathematical analogy","Aggregation and stratum weights","Simpson studied contingency tables. The dilution model is continuous and implies no association reversal."],
+ ["W2292591922","W2972007009","measurement analogy","Recovery weights can change a bulk readout","Cell yield and protein extraction use different denominators. No numerical transfer."],
+ ["W2623322007","W1966218941","alternative pathway","H3.3 deposition via DAXX and ATRX","Telomeric localization cannot be generalized to HIRA target genes."],
+ ["W2169640176","W1975859486","historical connection","Replication-independent assembly and H3.3 complexes","These are background mechanisms, not disease studies."],
+ ["W1975859486","W2292591922","historical connection","From nucleosome assembly to tissue maintenance","Molecular pathways do not predict the tissue phenotype alone."],
+ ["W2623322007","W1996837371","transfer candidate","H3.3 and persistence of active gene states","Memory of gene activity need not cause delayed pathology."]
+]

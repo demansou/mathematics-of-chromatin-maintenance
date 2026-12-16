@@ -22,8 +22,8 @@ OKR-4 in the parent initiative.
 
 ## Requirements
 
-- **E04-REQ-01 (OKR-4)** — Distinguish alternatives and preregister decision criteria for further review.
-- **E04-REQ-02 (OKR-4)** — Match tissue, time, genotype, endpoints and cohort independence for candidate replications.
+- **E04-REQ-01 (OKR-4)** — The project shall distinguish alternatives and preregister decision criteria for further review.
+- **E04-REQ-02 (OKR-4)** — The project shall match tissue, time, genotype, endpoints and cohort independence for candidate replications.
 
 ## Story Coverage Matrix
 

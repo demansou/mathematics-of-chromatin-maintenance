@@ -22,7 +22,7 @@ OKR-2 in the parent initiative.
 
 ## Requirements
 
-- **E02-REQ-01 (OKR-2)** — Expose directional references and mechanism analogies with transparent ranks and failure conditions.
+- **E02-REQ-01 (OKR-2)** — The project shall expose directional references and mechanism analogies with transparent ranks and failure conditions.
 
 ## Story Coverage Matrix
 

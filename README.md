@@ -1,0 +1,33 @@
+# Mathematics of Chromatin Maintenance
+
+**Can scar tissue alone explain a large drop in a protein signal?**
+
+Nicolas Valenzuela and colleagues [reported](https://pmc.ncbi.nlm.nih.gov/articles/PMC4833330/) at least 80% less MnSOD in a region of mouse heart where scar occupied at most 10% of the sampled tissue by volume. A second [first-author study](https://doi.org/10.1242/jcs.200642) found that skeletal muscle lacking the histone chaperone HIRA showed early transcriptional changes and later pathology.
+
+This independent, AI-assisted project asks what follows from those observations and which rival explanations remain possible. The cited authors have no implied role in or endorsement of this project.
+
+## Start with a counterexample
+
+If scar contributes at most 10% of the effective measurement weight, a linear mixture bounds intact-region signal at **2/9 of control**. But volume and measurement weight can differ. At 10% scar volume a hypothetical 36-fold relative contribution to the denominator could give exactly the same aggregate signal with unchanged intact tissue and no scar signal. The [12 Lean results](lean/README.md) establish conditional mathematics. Neither hypothetical weight nor intact-region abundance was measured here.
+
+| Explore | What to look for |
+|---|---|
+| [Research atlas](atlas/index.html) · [Methods](atlas/README.md) | Download the HTML file and open locally. Search 111 works, 441 directed citations and nine curated connections. |
+| [Published evidence](evidence/README.md) | Trace seven claims to their sources, including the negative ROS comparison. |
+| [Six hypotheses](hypotheses/README.md) | Examine alternatives, falsifiers and missing evidence. |
+| [Model source](lean/Chromatin.lean) · [Simulations](tools/model.py) | Compare exact bounds with synthetic histories of equal total burden. |
+| [Research charter](_bmad-output/charter.md) · [Decisions](_bmad-output/decisions.md) | Follow the BMAD program and its limitations. |
+
+## Reproduce
+
+Use Python 3.12, Node 22+, Git, Make and Elan. The initial cache download needs network access.
+
+```sh
+python3 -m pip install -r requirements-dev.txt
+make cache
+make verify
+```
+
+See [contributing](CONTRIBUTING.md) for scope checks, the official BMAD ticket utilities and the review process. Inspired by [Mathematics of Hearing Recovery at 1de4656](https://github.com/demansou/mathematics-of-hearing-recovery/tree/1de4656a664d526236e64e9699b0ca05bfd8d716). Original contributions use the [MIT license](LICENSE). OpenAlex metadata is CC0. [BMAD credits](tools/bmad/README.md) and third-party research rights remain separate.
+
+Exploratory research only. No clinical advice or validated predictive model.

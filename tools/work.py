@@ -56,6 +56,7 @@ def change(action, key, *args):
         _, meta, _ = plan.read_text().split('---\n', 2)
         fields = yaml.safe_load(meta)
         fields.update(files=sorted(set(args)), covers=info['covers'])
+        fields.update({k: info[k] for k in ('okrs','invariants','context')})
         plan.write_text('---\n' + yaml.safe_dump(fields, sort_keys=False) +
                         '---\n\n## Plan\n\n' + info['description'] +
                         '\n\n## Acceptance\n\n' + info['verify'] + '\n')
