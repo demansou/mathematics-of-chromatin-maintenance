@@ -15,5 +15,11 @@ with sync_playwright() as p:
  t.fill('#query','');t.select_option('#seed','W2623322007')
  assert t.evaluate('document.body.scrollWidth<=innerWidth')
  t.fill('#query','nonsense-abcxyz');assert t.locator('h2').inner_text()=='No matching papers'
+ t.fill('#query','MED:34103504')
+ t.locator('aside button').filter(has_text='lineage identity').click()
+ assert 'Europe PMC comparison' in t.locator('#detail').inner_text()
+ assert 'R1 · observation' in t.locator('#detail').inner_text()
+ t.locator('#detail button').filter(has_text='HIRA deficiency in muscle fibers').first.click()
+ assert 'S1 · observation' in t.locator('#detail').inner_text()
  assert not errors
  b.close()

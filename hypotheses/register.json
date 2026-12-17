@@ -29,7 +29,7 @@
   "alternative":"Assay-specific staining or scar-related secondary damage.",
   "prediction":"Within similar bulk readings, higher regional maxima associate with focal lesions.",
   "falsifier":"Reject if validated regional maxima stay below the prespecified injury threshold in lesion-positive samples.",
-  "available":"Two of six hearts showed positive patches. The ROS assay used a different endpoint.",
+  "available":"Two of six hearts showed positive patches. The ROS assay used a different endpoint in pooled non-scarred tissue.",
   "missing":"Matched spatial and aggregate observations with measurement limits and independent cohorts.",
   "theorems":["local_counterexample"]
  },
@@ -41,7 +41,7 @@
   "alternative":"Only baseline production changes, with unchanged relaxation.",
   "prediction":"At matched baseline and displacement, residual deviation is greater in deficient tissue.",
   "falsifier":"Reject slower relaxation if matched decay estimates are equal within a predefined equivalence margin or consistently faster.",
-  "available":"Resting group comparisons, without established equivalence.","missing":"Calibrated time series and independent estimates of baseline variability.",
+  "available":"Unmatched compartments for MnSOD and ROS, without established baseline equivalence.","missing":"Calibrated time series and independent estimates of baseline variability.",
   "theorems":["steady_ambiguity","equilibrium_iff","reverse_iff"]
  },
  {
@@ -65,5 +65,17 @@
   "falsifier":"Reject if independent uncertainty intervals for calibrated ratios are disjoint or held-out residuals systematically exceed bounds.",
   "available":"Qualitative resemblance with overlapping investigators.","missing":"Matched trajectories, external calibration and a held-out study.",
   "theorems":["contraction","equilibrium_iff"]
+ },
+ {
+  "id":"H7","title":"A size advantage can reverse as loss increases","priority":7,"confidence":"Low",
+  "motivation":"Mature-fiber hypertrophy and a shortage of large fibers after satellite cell loss raise a question about total area during repair. These are different biological comparisons.",
+  "sources":["S1","R1"],"model":"At a fixed follow-up, normalized area A(d)=(1-d)g+dps. Relative to a matched group, assume survivor gain G=g-g0>0 and replacement yield loss L=p0*s0-p*s>0. Predict one crossover at G/(G+L).",
+  "assumptions":"Matched loss share d on a common denominator, one replacement per lost unit at most, additive areas, comparable timing, stable within-group sizes and restoration probabilities across severity.",
+  "alternative":"Selective loss of small fibers inflates the observed mean. A delay in maturation or a severity-dependent change in replacement number can mimic or remove the crossover.",
+  "prediction":"An independently calibrated comparison has greater total area below the crossover and lower area above it. Counts distinguish fewer restored units from smaller restored units.",
+  "falsifier":"Reject the proposed ordering if a matched cohort rules out either positive gain or positive yield loss. Reject the stable-parameter model if a held-out contrast reverses the predicted sign beyond prespecified uncertainty or shows multiple resolved crossings.",
+  "available":"Separate mouse studies describe mature myofiber pathology and a size distribution among fibers after injury. Neither estimates this joint curve.",
+  "missing":"Matched animal-level baseline denominators, loss shares, survivor and replacement counts and sizes, independent calibration, prospective error margins and held-out severities.",
+  "theorems":["mean_masks_loss","area_gap","crossing_interior","area_lower_iff","area_equal_iff","two_shares_identify","yield_ambiguity","count_identifies","restore_bounds","restore_gain"]
  }
 ]

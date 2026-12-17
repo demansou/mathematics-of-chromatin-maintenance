@@ -12,3 +12,17 @@ after = []
 risk = "medium"
 hitl = false
 refine = false
+
+[[entry]]
+id = 2
+type = "story"
+title = "Connect the satellite cell comparison"
+description = "Link the satellite cell study to the mature fiber study and record cardiac observations with causal limits."
+verify = "Verify figure locators, the curated comparison, frozen record integrity and atlas navigation."
+covers = ["E02-REQ-01"]
+after = [1]
+risk = "medium"
+refine = false
+okrs = ["OKR-2"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]

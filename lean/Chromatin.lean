@@ -73,5 +73,102 @@ theorem steady_ambiguity :
     step (1/2) (1/2) 2 < step (3/4) (1/4) 2 := by
   norm_num [step]
 
+/-! Skeletal muscle accounting at a fixed follow-up. All scales are hypothetical.
+d is the share of reference units lost, g the surviving size, p the fraction
+replaced, and s the mean replacement size. Normalize the reference area to one. -/
+
+def area (d g p s : ℝ) := mix d g (p*s)
+
+def countShare (d p : ℝ) := mix d 1 p
+
+/-- More surviving area per unit can coexist with a smaller total. -/
+theorem mean_masks_loss :
+    let a := area (1/2) (5/4) (1/2) (3/4)
+    let n := countShare (1/2) (1/2)
+    0 < n ∧ 1 < a/n ∧ a < 1 := by
+  norm_num [area, countShare, mix]
+
+/-- The comparison group may itself have incomplete regeneration. -/
+theorem area_gap (d g p s g₀ p₀ s₀ : ℝ) :
+    area d g p s - area d g₀ p₀ s₀ =
+    (g-g₀) - d*((g-g₀) + (p₀*s₀-p*s)) := by
+  unfold area mix
+  ring
+
+def crossing (gain loss : ℝ) := gain / (gain + loss)
+
+theorem crossing_interior {gain loss : ℝ} (hg : 0 < gain) (hl : 0 < loss) :
+    0 < crossing gain loss ∧ crossing gain loss < 1 := by
+  have h := add_pos hg hl
+  unfold crossing
+  exact ⟨div_pos hg h, (div_lt_iff₀ h).2 (by linarith)⟩
+
+theorem area_lower_iff {d g p s g₀ p₀ s₀ : ℝ}
+    (hg : g₀ < g) (hl : p*s < p₀*s₀) :
+    area d g p s < area d g₀ p₀ s₀ ↔ crossing (g-g₀) (p₀*s₀-p*s) < d := by
+  rw [← sub_neg, area_gap, crossing, div_lt_iff₀ (by linarith)]
+  constructor <;> intro h <;> linarith
+
+theorem area_equal_iff {d g p s g₀ p₀ s₀ : ℝ}
+    (hg : g₀ < g) (hl : p*s < p₀*s₀) :
+    area d g p s = area d g₀ p₀ s₀ ↔ d = crossing (g-g₀) (p₀*s₀-p*s) := by
+  rw [← sub_eq_zero, area_gap, crossing, eq_div_iff (by linarith)]
+  constructor <;> intro h <;> linarith
+
+/-- Two distinct loss shares identify g and the product p*s under fixed parameters. -/
+theorem two_shares_identify {a b g p s g' p' s' : ℝ} (hab : a ≠ b)
+    (ha : area a g p s = area a g' p' s') (hb : area b g p s = area b g' p' s') :
+    g = g' ∧ p*s = p'*s' := by
+  have ea := area_gap a g p s g' p' s'
+  have eb := area_gap b g p s g' p' s'
+  rw [ha, sub_self] at ea
+  rw [hb, sub_self] at eb
+  have he : (a-b)*((g-g')+(p'*s'-p*s)) = 0 := by linarith
+  have hz := (mul_eq_zero.mp he).resolve_left (sub_ne_zero.mpr hab)
+  rw [hz, mul_zero] at ea
+  constructor <;> linarith
+
+/-- Even the whole response curve cannot separate replacement count and size. -/
+theorem yield_ambiguity (d g : ℝ) :
+    area d g (1/2) (3/4) = area d g (3/4) (1/2) := by
+  unfold area mix
+  ring
+
+theorem count_identifies {d p q : ℝ} (hd : 0 < d) :
+    countShare d p = countShare d q ↔ p = q := by
+  unfold countShare mix
+  rw [add_right_inj, mul_right_inj' hd.ne']
+
+/-- A fraction k of the still vacant units is restored in one interval. -/
+def restore (p k : ℝ) := p + k*(1-p)
+
+theorem restore_bounds {p k : ℝ} (hp : p ≤ 1) (hk : 0 ≤ k) (hu : k ≤ 1) :
+    p ≤ restore p k ∧ restore p k ≤ 1 := by
+  unfold restore
+  constructor <;> nlinarith
+
+theorem restore_gain (d g p s k : ℝ) :
+    area d g (restore p k) s - area d g p s = d*s*k*(1-p) := by
+  unfold area mix restore
+  ring
+
+/-! Cardiac inference is a separate problem. In both toy systems an underlying
+state u generates damage m = u. A susceptibility v gates the scar outcome.
+The two systems disagree about whether damage mediates the effect of u. -/
+
+def scar (mediated u v m : Bool) := (if mediated then m else u) && v
+
+theorem same_observations (u v : Bool) :
+    scar true u v u = scar false u v u := by rfl
+
+/-- No function of the complete natural response table can always predict the
+outcome when damage is set to false at u = v = true. -/
+theorem no_scar_rule :
+    ¬ ∃ predict : (Bool → Bool → Bool) → Bool, ∀ mediated : Bool,
+      predict (fun u v => scar mediated u v u) = scar mediated true true false := by
+  rintro ⟨predict, h⟩
+  have eq : false = true := (h true).symm.trans (h false)
+  contradiction
+
 end
 end Chromatin

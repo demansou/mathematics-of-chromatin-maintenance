@@ -11,3 +11,15 @@ import Chromatin
 #print axioms Chromatin.history_gap
 #print axioms Chromatin.local_counterexample
 #print axioms Chromatin.steady_ambiguity
+#print axioms Chromatin.mean_masks_loss
+#print axioms Chromatin.area_gap
+#print axioms Chromatin.crossing_interior
+#print axioms Chromatin.area_lower_iff
+#print axioms Chromatin.area_equal_iff
+#print axioms Chromatin.two_shares_identify
+#print axioms Chromatin.yield_ambiguity
+#print axioms Chromatin.count_identifies
+#print axioms Chromatin.restore_bounds
+#print axioms Chromatin.restore_gain
+#print axioms Chromatin.same_observations
+#print axioms Chromatin.no_scar_rule
