@@ -30,7 +30,7 @@ const $=id=>document.getElementById(id), works=db.works, entries=Object.values(w
 const claims=id=>db.claims.filter(c=>c.work===id), ties=id=>db.transfers.filter(t=>t.slice(0,2).includes(id));
 const node=(tag,txt,parent)=>{let el=document.createElement(tag);el.textContent=txt;parent.append(el);return el};
 let active=$('seed').value;
-$('summary').textContent=entries.length+' papers · '+entries.reduce((n,w)=>n+w.out.length,0)+' citations · '+db.transfers.length+' curated connections · OpenAlex '+db.retrieved;
+$('summary').textContent=entries.length+' papers · '+entries.reduce((n,w)=>n+w.out.length,0)+' citations · '+db.transfers.length+' curated connections · OpenAlex + Europe PMC '+db.retrieved;
 function button(parent,w,label,selected=false){
  const b=node('button',w.title,parent);node('span',label,b);
  if(selected)b.setAttribute('aria-current','true');
@@ -92,7 +92,7 @@ function show(reset=false){
  const link=node('a',w.doi||'OpenAlex record',box);link.href=w.doi||'https://openalex.org/'+w.id;
  link.target='_blank';link.rel='noopener';
  const [n,s]=w.rank[seed];
- node('p',n+' shared references · '+w.size+' indexed here · '+works[seed].size+' for the seed · cosine '+(s===null?'undefined':s.toFixed(4)),box);
+ node('p',w.id.startsWith('MED:')?'Europe PMC comparison · no indexed reference list in this snapshot.':n+' shared references · '+w.size+' indexed here · '+works[seed].size+' for the seed · cosine '+(s===null?'undefined':s.toFixed(4)),box);
  neighborhood(box,w);
  if(!claims(active).length)node('p','Bibliographic record only. Scientific claims have not been assessed.',box);
  for(const c of claims(active)){

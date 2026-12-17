@@ -11,6 +11,13 @@ def read(path):
 def graph():
     data = read('atlas/works.json')
     works = {w['id']:w for w in data['works']}
+    # The topic screen supplies a comparison without a reference list.
+    key = 'MED:34103504'
+    paper = read('evidence/search.json')['records'][key]
+    doi = 'https://doi.org/' + paper['doi']
+    if any((w['doi'] or '').lower() == doi for w in works.values()):
+        raise ValueError('Reconcile satellite cell identifiers before updating the atlas')
+    works[key] = dict(id=key, title=paper['title'], year=paper['year'], doi=doi, refs=[])
     refs = {i:set(w['refs']) for i,w in works.items()}
     for i,w in works.items():
         w['size'] = len(refs[i])

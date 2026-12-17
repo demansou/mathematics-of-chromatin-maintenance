@@ -10,7 +10,7 @@ def names():
         raise ValueError('Forbidden declaration or proof shortcut')
     actual = re.findall(r'^theorem (\w+)',source,re.M)
     listed = re.findall(r'^#print axioms Chromatin\.(\w+)$',Path('lean/Audit.lean').read_text(),re.M)
-    if len(set(actual)) < 12 or actual != listed or len(actual)!=len(set(actual)):
+    if len(set(actual)) < 24 or actual != listed or len(actual)!=len(set(actual)):
         raise ValueError('Incomplete audit manifest')
     return actual
 

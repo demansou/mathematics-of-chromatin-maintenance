@@ -1,7 +1,7 @@
 ---
 title: Challenge a shared growth and repair model
 ticket: 4
-status: in-progress
+status: in-review
 files:
 - README.md
 - _bmad-output/decisions.md
@@ -29,3 +29,7 @@ Register a falsifiable skeletal prediction and distinguish explanations of the c
 ## Acceptance
 
 Check every source and theorem link. Preserve uncertainty, alternative explanations and a decision rule.
+
+## Evidence
+
+make verify checked all seven hypotheses against the nine claims and 24 named Lean results. H7 is a proposed held-out test. The two cited studies do not identify its parameters. H2 addresses dilution only. Reproduce scope with make scope BASE=f58632b.

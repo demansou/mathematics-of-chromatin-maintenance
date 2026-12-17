@@ -15,9 +15,9 @@ risk: medium
 
 - OKR-2 / CAP-2 · Independent discovery routes. Rebuild the graph offline and test filters, rankings and citation directions.
 
-- OKR-3 / CAP-3 · Conditional mathematics. Compile with pinned Mathlib and audit every theorem using Lean. Recompute exact thresholds and check illustrative trajectories independently.
+- OKR-3 / CAP-3 · Conditional mathematics. Compile with pinned Mathlib and audit every theorem using Lean. Recompute exact thresholds and check illustrative trajectories independently. Check loss thresholds, count ambiguity and causal counterexamples.
 
-- OKR-4 / CAP-4 · Falsifiable predictions. Validate required fields and model links for H1 through H6. Record inclusion reasons and explicit negative searches with dates.
+- OKR-4 / CAP-4 · Falsifiable predictions. Validate required fields and model links for H1 through H7. Record inclusion reasons and explicit negative searches with dates.
 
 ## Invariants
 

@@ -17,3 +17,15 @@ Let x be a dimensionless deficit, a the fraction retained each interval, and b t
 In [synthetic histories](../evidence/trajectories.csv), a = 3/4, x starts at zero and the same unit burden arrives early, late or evenly. After two intervals the deficits are 3/4, 1 and 7/8 respectively. The history_gap identity explains the ordering. It also gives H5 a simple rival model.
 
 The remaining examples exhibit identical means with different local threshold crossings and identical fixed points with different responses to displacement. These are existence results. No published sample was fitted.
+
+## Fiber size and the limits of causal inference
+
+The [growth and regeneration guide](../growth/README.md) defines the quantities, gives the assumptions and separates the cardiac question. The following results bring the audit to 24.
+
+| Lean declarations | Interpretation |
+|---|---|
+| mean_masks_loss | Larger observed mean with smaller total area. |
+| area_gap, crossing_interior, area_lower_iff, area_equal_iff | Exact comparison, interior threshold, strict reversal and equality under a positive survivor advantage and replacement deficit. |
+| two_shares_identify, yield_ambiguity, count_identifies | Two different loss shares identify size and yield. Counts at positive loss break the count–size ambiguity. |
+| restore_bounds, restore_gain | One restoration step and the associated change in area at fixed sizes. |
+| same_observations, no_scar_rule | Observational agreement of two Boolean systems and impossibility of a universally correct prediction of their response to fixing the damage variable. |

@@ -7,5 +7,6 @@
  ["W2623322007","W1966218941","alternative pathway","H3.3 deposition via DAXX and ATRX","Telomeric localization cannot be generalized to HIRA target genes."],
  ["W2169640176","W1975859486","historical connection","Replication-independent assembly and H3.3 complexes","These are background mechanisms, not disease studies."],
  ["W1975859486","W2292591922","historical connection","From nucleosome assembly to tissue maintenance","Molecular pathways do not predict the tissue phenotype alone."],
- ["W2623322007","W1996837371","transfer candidate","H3.3 and persistence of active gene states","Memory of gene activity need not cause delayed pathology."]
+ ["W2623322007","W1996837371","transfer candidate","H3.3 and persistence of active gene states","Memory of gene activity need not cause delayed pathology."],
+ ["W2623322007","MED:34103504","different cell populations","Mature fiber size and satellite cell contribution to repair","Mature myofiber hypertrophy and size distributions after injury differ in lineage, tissue state and timing. Neither reports the fraction of lost units restored in a common cohort."]
 ]
