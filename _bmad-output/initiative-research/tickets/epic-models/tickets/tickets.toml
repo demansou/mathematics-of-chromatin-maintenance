@@ -27,3 +27,17 @@ after = []
 risk = "medium"
 hitl = false
 refine = false
+
+[[entry]]
+id = 3
+type = "story"
+title = "Separate growth from regeneration"
+description = "Prove crossover and identification conditions for skeletal muscle and exhibit rival explanations for cardiac scarring."
+verify = "Audit all Lean results. Check exact synthetic scenarios, degenerate cases and interactive predictions."
+covers = ["E03-REQ-03"]
+after = [2]
+risk = "medium"
+refine = false
+okrs = ["OKR-3"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]

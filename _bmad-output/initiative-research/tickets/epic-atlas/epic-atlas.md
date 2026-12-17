@@ -29,7 +29,9 @@ OKR-2 in the parent initiative.
 | Ticket | Outcome | Requirement |
 |---|---|---|
 | 2.1 | Build an offline atlas | E02-REQ-01 |
+| 2.2 | Connect the satellite cell comparison | E02-REQ-01 |
 
 ## Done when
 
 - Rebuild the graph offline and test filters, rankings and citation directions.
+- Verify figure locators, the curated comparison, frozen record integrity and atlas navigation.

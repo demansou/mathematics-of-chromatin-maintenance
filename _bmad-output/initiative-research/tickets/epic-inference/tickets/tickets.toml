@@ -41,3 +41,17 @@ refine = false
 okrs = ["OKR-4"]
 invariants = ["INV-1"]
 context = ["_bmad-output/initiative-research/initiative-research.md"]
+
+[[entry]]
+id = 4
+type = "story"
+title = "Challenge a shared growth and repair model"
+description = "Register a falsifiable skeletal prediction and distinguish explanations of the cardiac scar from assay dilution."
+verify = "Check every source and theorem link. Preserve uncertainty, alternative explanations and a decision rule."
+covers = ["E04-REQ-03"]
+after = [3]
+risk = "medium"
+refine = false
+okrs = ["OKR-4"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-research/initiative-research.md"]
