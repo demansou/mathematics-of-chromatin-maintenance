@@ -1,5 +1,32 @@
 # Mathematics of Chromatin Maintenance
 
+[![Verification](https://github.com/demansou/mathematics-of-chromatin-maintenance/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/demansou/mathematics-of-chromatin-maintenance/actions/workflows/verify.yml) · [Workflow](.github/workflows/verify.yml) · [Research guide](#research-guide)
+
+**Can average muscle fiber size increase while total fiber area decreases?**
+
+I’m Daniel, a software engineer seeking independent validation of my analysis. I use AI assistance to turn published claims into explicit assumptions, executable tests and Lean proofs. I welcome checks of the assumptions and counterexamples from people familiar with the experiments.
+
+## Reproduce the checks
+
+Use Python 3.12, Node.js 22+, Git, Make and Elan with the [pinned Lean version](lean/lean-toolchain). Install dependencies in a virtual environment with `python -m pip install -r requirements-dev.txt`. Run `make cache` once before verification. Tests use the checked-in evidence and models. [Browser checks](CONTRIBUTING.md) run separately.
+
+```sh
+make verify
+```
+
+A zero exit code means the enabled tests and proof checks passed. A failure means a check needs investigation. Skipped checks and missing observations remain unverified. CI does not rerun NoFake or establish a biological mechanism.
+
+## Acceptance criteria
+
+| Stage | What to check | Evidence |
+| --- | --- | --- |
+| Specification | Keep cell populations and endpoints aligned when comparing studies. | [Source claims](evidence/claims.json) · [Cohort review](evidence/replication.md) |
+| Formal verification | With linear mixing, nonnegative signals, scar weight ≤ 0.1 and total signal ≤ 0.2, intact signal must be ≤ 2/9. | [Assumptions](lean/README.md) · [residual_bound](lean/Chromatin.lean) |
+| Validation | Reproduce the synthetic reversal in mean and total area. | [Growth tests](tests/test_growth.py) · [Model](growth/README.md) |
+| Unverified | Does the reversal occur in a matched cohort? | [Evidence review](evidence/README.md). No NoFake figure audit is implemented. |
+
+## Research guide
+
 **Can larger muscle fibers hide incomplete repair?**
 
 [Explore the interactive model](growth/index.html) · [Read the mathematical argument](growth/README.md) · [Examine the cardiac evidence](growth/README.md#what-caused-the-heart-scar)

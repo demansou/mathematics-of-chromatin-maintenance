@@ -29,6 +29,7 @@ OKR-2 in the parent initiative.
 | Ticket | Outcome | Requirement |
 |---|---|---|
 | 2.1 | Audit every change | E02-REQ-01 |
+| 2.2 | Trace claims to verification commands | E02-REQ-01 |
 
 ## Done when
 
