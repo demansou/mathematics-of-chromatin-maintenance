@@ -12,3 +12,15 @@ after = []
 risk = "medium"
 hitl = false
 refine = false
+
+[[entry]]
+id = 2
+type = "story"
+title = "Trace claims to verification commands"
+description = "Lead README with engineering intent, acceptance criteria and evidence boundaries."
+verify = "Run make verify and inspect evidence links."
+covers = ["E02-REQ-01"]
+okrs = ["OKR-2"]
+invariants = ["INV-1"]
+context = ["_bmad-output/initiative-repository/initiative-repository.md"]
+risk = "low"
